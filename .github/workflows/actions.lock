@@ -7,13 +7,13 @@ workflows:
         - 'actions/checkout@v7.0.1'
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'voidzero-dev/setup-vp@v1.22.1'
+        - 'voidzero-dev/setup-vp@v1.23.1'
     '.github/workflows/dependabot-auto-merge.yml':
         - 'dependabot/fetch-metadata@v3.1.0'
     '.github/workflows/publish.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
-        - 'voidzero-dev/setup-vp@v1.22.1'
+        - 'voidzero-dev/setup-vp@v1.23.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -30,8 +30,8 @@ dependencies:
         commit: 'sha1-25dd0e34f4fe68f24cc83900b1fe3fe149efef98'
         owner_id: 27347476
         repo_id: 371068214
-    'voidzero-dev/setup-vp@v1.22.1':
-        ref: 'v1.22.1'
-        commit: 'sha1-12ac3887d08942687c0a9b09c59b320aacd7bf11'
+    'voidzero-dev/setup-vp@v1.23.1':
+        ref: 'v1.23.1'
+        commit: 'sha1-18364cd6654b7cbd8e66ce9e864c858e19681f28'
         owner_id: 149750581
         repo_id: 1133264797
